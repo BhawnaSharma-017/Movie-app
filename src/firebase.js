@@ -4,12 +4,12 @@ import {addDoc, collection, getFirestore} from "firebase/firestore"
 import { toast } from "react-toastify";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyBOQgu-a9b8d7U08nu5WKlOC_v6nqA3YcM",
-  authDomain: "movie-clone-ac19d.firebaseapp.com",
-  projectId: "movie-clone-ac19d",
-  storageBucket: "movie-clone-ac19d.firebasestorage.app",
-  messagingSenderId: "486254881164",
-  appId: "1:486254881164:web:94082ad1396c9373e38ea9"
+    apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
+    authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
+    projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID,
+    storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET,
+    messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID,
+    appId: import.meta.env.VITE_FIREBASE_APP_ID,
 };
 
 const app = initializeApp(firebaseConfig);
